@@ -38,6 +38,7 @@
 | [1882-process-tasks-using-servers](https://github.com/sauravraj13/LEETCODE/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/sauravraj13/LEETCODE/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2022-convert-1d-array-into-2d-array](https://github.com/sauravraj13/LEETCODE/tree/main/2022-convert-1d-array-into-2d-array/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/sauravraj13/LEETCODE/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/sauravraj13/LEETCODE/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2643-row-with-maximum-ones](https://github.com/sauravraj13/LEETCODE/tree/main/2643-row-with-maximum-ones/) | Easy |
 | [2747-count-zero-request-servers](https://github.com/sauravraj13/LEETCODE/tree/main/2747-count-zero-request-servers/) | Medium |
@@ -385,6 +386,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/sauravraj13/LEETCODE/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/sauravraj13/LEETCODE/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -478,4 +480,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/sauravraj13/LEETCODE/tree/main/1201-ugly-number-iii/) | Medium |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/sauravraj13/LEETCODE/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 <!---LeetCode Topics End-->
