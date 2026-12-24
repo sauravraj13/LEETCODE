@@ -186,6 +186,7 @@
 | [0069-sqrtx](https://github.com/sauravraj13/LEETCODE/tree/main/0069-sqrtx/) | Easy |
 | [0258-add-digits](https://github.com/sauravraj13/LEETCODE/tree/main/0258-add-digits/) | Easy |
 | [0292-nim-game](https://github.com/sauravraj13/LEETCODE/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/sauravraj13/LEETCODE/tree/main/0319-bulb-switcher/) | Medium |
 | [0342-power-of-four](https://github.com/sauravraj13/LEETCODE/tree/main/0342-power-of-four/) | Easy |
 | [0836-rectangle-overlap](https://github.com/sauravraj13/LEETCODE/tree/main/0836-rectangle-overlap/) | Easy |
 | [1201-ugly-number-iii](https://github.com/sauravraj13/LEETCODE/tree/main/1201-ugly-number-iii/) | Medium |
@@ -330,6 +331,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/sauravraj13/LEETCODE/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/sauravraj13/LEETCODE/tree/main/0319-bulb-switcher/) | Medium |
 ## Minimax
 | Problem Name | Difficulty |
 | ------- | ------- |
