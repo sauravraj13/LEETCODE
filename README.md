@@ -188,6 +188,7 @@
 | [0292-nim-game](https://github.com/sauravraj13/LEETCODE/tree/main/0292-nim-game/) | Easy |
 | [0319-bulb-switcher](https://github.com/sauravraj13/LEETCODE/tree/main/0319-bulb-switcher/) | Medium |
 | [0342-power-of-four](https://github.com/sauravraj13/LEETCODE/tree/main/0342-power-of-four/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/sauravraj13/LEETCODE/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0836-rectangle-overlap](https://github.com/sauravraj13/LEETCODE/tree/main/0836-rectangle-overlap/) | Easy |
 | [1201-ugly-number-iii](https://github.com/sauravraj13/LEETCODE/tree/main/1201-ugly-number-iii/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sauravraj13/LEETCODE/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
@@ -306,6 +307,7 @@
 | [0137-single-number-ii](https://github.com/sauravraj13/LEETCODE/tree/main/0137-single-number-ii/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/sauravraj13/LEETCODE/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0342-power-of-four](https://github.com/sauravraj13/LEETCODE/tree/main/0342-power-of-four/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/sauravraj13/LEETCODE/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/sauravraj13/LEETCODE/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/sauravraj13/LEETCODE/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sauravraj13/LEETCODE/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
@@ -348,6 +350,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/sauravraj13/LEETCODE/tree/main/0301-remove-invalid-parentheses/) | Hard |
+| [0672-bulb-switcher-ii](https://github.com/sauravraj13/LEETCODE/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/sauravraj13/LEETCODE/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/sauravraj13/LEETCODE/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/sauravraj13/LEETCODE/tree/main/1992-find-all-groups-of-farmland/) | Medium |
@@ -409,6 +412,7 @@
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/sauravraj13/LEETCODE/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/sauravraj13/LEETCODE/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/sauravraj13/LEETCODE/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/sauravraj13/LEETCODE/tree/main/1992-find-all-groups-of-farmland/) | Medium |
