@@ -68,6 +68,7 @@
 | [3886-sum-of-sortable-integers](https://github.com/sauravraj13/LEETCODE/tree/main/3886-sum-of-sortable-integers/) | Hard |
 | [3903-smallest-stable-index-i](https://github.com/sauravraj13/LEETCODE/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3934-smallest-unique-subarray](https://github.com/sauravraj13/LEETCODE/tree/main/3934-smallest-unique-subarray/) | Hard |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/sauravraj13/LEETCODE/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -221,6 +222,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sauravraj13/LEETCODE/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [2906-construct-product-matrix](https://github.com/sauravraj13/LEETCODE/tree/main/2906-construct-product-matrix/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/sauravraj13/LEETCODE/tree/main/3903-smallest-stable-index-i/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/sauravraj13/LEETCODE/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
