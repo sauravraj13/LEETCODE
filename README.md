@@ -269,6 +269,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/sauravraj13/LEETCODE/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [1357-apply-discount-every-n-orders](https://github.com/sauravraj13/LEETCODE/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/sauravraj13/LEETCODE/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/sauravraj13/LEETCODE/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/sauravraj13/LEETCODE/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2747-count-zero-request-servers](https://github.com/sauravraj13/LEETCODE/tree/main/2747-count-zero-request-servers/) | Medium |
 | [2965-find-missing-and-repeated-values](https://github.com/sauravraj13/LEETCODE/tree/main/2965-find-missing-and-repeated-values/) | Easy |
@@ -291,6 +292,7 @@
 | [0301-remove-invalid-parentheses](https://github.com/sauravraj13/LEETCODE/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/sauravraj13/LEETCODE/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [0940-distinct-subsequences-ii](https://github.com/sauravraj13/LEETCODE/tree/main/0940-distinct-subsequences-ii/) | Hard |
+| [1796-second-largest-digit-in-a-string](https://github.com/sauravraj13/LEETCODE/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1927-sum-game](https://github.com/sauravraj13/LEETCODE/tree/main/1927-sum-game/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/sauravraj13/LEETCODE/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/sauravraj13/LEETCODE/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
